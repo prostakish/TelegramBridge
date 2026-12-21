@@ -1,22 +1,22 @@
 {
-  "versions": {
-    "1.20": {
-      "version": "1.1.0",
-      "url": "https://github.com/prostakish/telegrambridge-updates/releases/download/v1.1.0/TelegramBridge-1.1.0-mc1.20.jar",
-      "sha256": "ad467582f20dd74a96c25edfbc013cb9d837df292f51f5379b7e4873501d5b45",
-      "notes": "TelegramBridge 1.1.0"
-    },
-    "1.21": {
-      "version": "1.1.0",
-      "url": "https://github.com/prostakish/telegrambridge-updates/releases/download/v1.1.0/TelegramBridge-1.1.0-mc1.21.jar",
-      "sha256": "29bf360b28b3fa310456aac11136ec34fc07b581eeb5c518710b728c18fca28c",
-      "notes": "TelegramBridge 1.1.0"
-    },
-    "26": {
-      "version": "1.1.0",
-      "url": "https://github.com/prostakish/telegrambridge-updates/releases/download/v1.1.0/TelegramBridge-1.1.0-mc26.jar",
-      "sha256": "197ca0f85efa3c0bde1d23c59c4963e2d5c6d80850046e70447ccb14f32b6499",
-      "notes": "TelegramBridge 1.1.0"
-    }
-  }
+    "versions":  {
+                     "1.20":  {
+                                  "version":  "1.1.1",
+                                  "url":  "https://github.com/prostakish/telegrambridge-updates/releases/download/v1.1.1/TelegramBridge-1.1.1-mc1.20.jar",
+                                  "sha256":  "6de35c75b5b58c30718526c9bc41e68279efbc099c40307ee3791a7dfbbfa7cb",
+                                  "notes":  "TelegramBridge 1.1.1"
+                              },
+                     "1.21":  {
+                                  "version":  "1.1.1",
+                                  "url":  "https://github.com/prostakish/telegrambridge-updates/releases/download/v1.1.1/TelegramBridge-1.1.1-mc1.21.jar",
+                                  "sha256":  "a0609307bab527ea1e5d6eb359c6d748be4b0e0f51ea981acf2ff27227f03544",
+                                  "notes":  "TelegramBridge 1.1.1"
+                              },
+                     "26":  {
+                                "version":  "1.1.1",
+                                "url":  "https://github.com/prostakish/telegrambridge-updates/releases/download/v1.1.1/TelegramBridge-1.1.1-mc26.jar",
+                                "sha256":  "d3a900d03334a31d8a850410a5b3346c6112239f3ffef3b3b15bedec524be6e3",
+                                "notes":  "TelegramBridge 1.1.1"
+                            }
+                 }
 }
