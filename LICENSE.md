@@ -1,57 +1,57 @@
-# Лицензионное соглашение TelegramBridge
+# TelegramBridge License
 
-Документ действует для плагина TelegramBridge для Paper (версии Lite и Pro, включая обновления). Установка, запуск или использование плагина означают согласие с этими условиями. Если условия не подходят, плагин нужно удалить и не использовать.
+This license applies to the TelegramBridge plugin for Paper (Lite and Pro, including updates). Installing, running or using the plugin means you agree to these terms. If you don't agree, remove the plugin and don't use it.
 
-## 1. Стороны и предмет
+## 1. Who I am and what this covers
 
-Продавец — автор плагина TelegramBridge (PROSTAK), который выдаёт ключи Pro и оказывает поддержку. Контакты продавца, цена, состав покупки и порядок оплаты указаны на странице продажи (Boosty, Telegram, spigotmc.ru или другая площадка, через которую совершена покупка).
+I'm PROSTAK, the author of TelegramBridge. I issue Pro keys and provide support. My contact details, the price, what is included and how to pay are listed on the sales page (Boosty, Telegram, spigotmc.ru or another platform where you bought Pro).
 
-Lite распространяется бесплатно. Pro предоставляется по личному ключу после оплаты.
+I give Lite away for free. I provide Pro with a personal key after payment.
 
-## 2. Что разрешено
+## 2. What you can do
 
-- Использовать Lite на своих серверах Paper без ограничения количества серверов.
-- Передавать оригинальный jar Lite без изменений другим владельцам серверов, если за это не берётся плата.
-- Использовать Pro на одном сервере, для которого выдан ключ (один ключ — один ID сервера).
-- Делать резервные копии своих конфигов, журналов и папки плагина.
+- Use Lite on your Paper servers without a server limit.
+- Share the original Lite jar unchanged with other server owners, as long as you don't charge for it.
+- Use Pro on one server that the key was issued for (one key for one server ID).
+- Make backups of your configs, logs and plugin folder.
 
-## 3. Что запрещено
+## 3. What you can't do
 
-- Публиковать, продавать, передавать или перепродавать ключ Pro, а также выкладывать jar Pro-версии в открытый доступ.
-- Использовать один ключ Pro на нескольких серверах, подменять ID сервера, обходить проверку лицензии, вскрывать или изменять код проверки.
-- Удалять уведомления о правах и лицензиях из jar и документации.
-- Выдавать плагин или его части за свой продукт.
+- Publish, sell, share or resell a Pro key, or upload the Pro jar anywhere public.
+- Use one Pro key on several servers, change the server ID, bypass the license check, or crack or modify the license code.
+- Remove copyright and license notices from the jar or docs.
+- Claim the plugin or any part of it as your own.
 
-## 4. Привязка ключа и перевыпуск
+## 4. Key binding and reissue
 
-Ключ Pro может быть привязан к ID сервера. ID создаётся при первом запуске плагина и хранится в `plugins/TelegramBridge/state.yml` (`license-server-id`), его показывает команда `/tg doctor`. При чистой установке без копии `state.yml`, переносе на другой сервер или смене ID ключ перестаёт подходить. В этом случае напишите продавцу: ключ перевыпускается на тот же срок для нового ID, если условия использования не нарушались. Продавец вправе отказать в перевыпуске при нарушении соглашения.
+A Pro key can be tied to a server ID. The ID is created on the first plugin start and stored in `plugins/TelegramBridge/state.yml` (`license-server-id`). You can see it with `/tg doctor`. If you do a clean install without `state.yml`, move to another server or change the ID, the key stops working. In that case, message me. I reissue the key for the new ID for the same period if the terms were not broken. I can refuse a reissue if the terms were violated.
 
-При переносе ключа на другой сервер продавец может отозвать старый ключ. Если в `config.yml` задан `license.revocations-url`, плагин загружает подписанный список отзыва ключей и переводит отозванный ключ в Lite. На серверах без доступа к списку отзыва старый ключ действует до указанного в нём срока.
+When you move a key to another server, I can revoke the old key. If `license.revocations-url` is set in `config.yml`, the plugin downloads a signed revocation list and switches a revoked key to Lite. On servers that can't reach the revocation list, the old key works until its expiration date.
 
-Старые ключи без привязки к серверу продолжают работать, если они были выданы до появления привязки.
+Old keys without server binding keep working if they were issued before binding was added.
 
-## 5. Обновления, поддержка и изменения
+## 5. Updates, support and changes
 
-Объём обновлений и поддержки указан на странице продажи. Продавец может выпускать новые версии, менять состав функций Lite и Pro, требования к версии Paper и Java. Для несовместимых обновлений публикуется список изменений.
+The scope of updates and support is listed on the sales page. I can release new versions and change what is included in Lite and Pro, as well as the required Paper and Java versions. For breaking updates I publish a changelog.
 
-## 6. Возврат и оплата
+## 6. Refunds and payment
 
-Оплата, возврат и споры по платежу регулируются правилами площадки, через которую куплен Pro, и законодательством РФ. Если ключ не подходит или плагин не работает из-за нашей ошибки, напишите продавцу: ключ заменят или вернут деньги в порядке площадки.
+Payment, refunds and payment disputes are handled by the rules of the platform where you bought Pro and by the law of the Russian Federation. If the key doesn't work or the plugin is broken because of my mistake, message me. I will replace the key or refund you according to the platform's rules.
 
-## 7. Сторонние продукты
+## 7. Third-party products
 
-Плагин работает на Paper и может использовать Vault, LuckPerms, WorldGuard, WorldEdit, CoreProtect и PlaceholderAPI. Эти продукты не входят в поставку, их лицензии и условия действуют отдельно. Для Telegram нужен собственный токен бота от @BotFather. CoreProtect должен поддерживать версию вашего сервера: например, CoreProtect 25.0 на Paper 26.4.1 не запускается, поэтому команды `/co` там недоступны.
+The plugin runs on Paper and can use Vault, LuckPerms, WorldGuard, WorldEdit, CoreProtect and PlaceholderAPI. Those products are not included. Their licenses and terms apply separately. Telegram requires your own bot token from @BotFather. CoreProtect must support your server version. For example, CoreProtect 25.0 does not start on Paper 26.4.1, so `/co` commands won't work there.
 
-NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT. Плагин не связан с Mojang, Microsoft, PaperMC, Telegram и авторами перечисленных плагинов.
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT. The plugin is not affiliated with Mojang, Microsoft, PaperMC, Telegram or the authors of the plugins listed above.
 
-## 8. Гарантии и ответственность
+## 8. Warranty and liability
 
-Плагин предоставляется «как есть». Продавец не гарантирует работу без ошибок на любых сборках Paper, сторонних плагинах и хостингах. Перед обновлениями делайте резервные копии данных сервера и папки плагина. Ответственность продавца ограничена суммой, уплаченной за ключ Pro за последние 12 месяцев; убытки из-за потери данных, простоя сервера, блокировок Telegram и действий сторонних плагинов продавец не возмещает, если иное не требует закон.
+The plugin is provided "as is". I don't guarantee that it will work without errors on every Paper build, third-party plugin or hosting provider. Back up your server data and plugin folder before updating. My liability is limited to the amount you paid for the Pro key in the last 12 months. I'm not liable for data loss, server downtime, Telegram blocks or actions of third-party plugins, unless the law says otherwise.
 
-## 9. Прекращение действия
+## 9. Termination
 
-При нарушении соглашения лицензия Pro прекращается: ключ не продлевается, обновления и поддержка не предоставляются. Lite можно продолжать использовать на условиях раздела 2.
+If you break these terms, your Pro license ends: the key is not renewed, and updates and support are not provided. You can keep using Lite under section 2.
 
-## 10. Контакты
+## 10. Contact
 
-Вопросы по лицензии, перевыпуску и возврату — через контакт, указанный на странице продажи или в сообщении с ключом.
+Questions about the license, key reissue or refunds: use the contact on the sales page or in the message with your key.
