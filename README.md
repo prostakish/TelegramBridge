@@ -50,7 +50,7 @@ The free Lite version includes:
 
 Pro unlocks all chats and custom formats, PlaceholderAPI, account linking, moderation from Telegram (kick, mute, ban, warnings), the full audit log with search and export, SQLite storage, alerts, subscriptions, automation rules, webhooks, incoming HTTP events, Discord notifications, multi-server support and integrations with Vault, LuckPerms, WorldGuard, CoreProtect and PlaceholderAPI.
 
-Pro is tied to one server ID. You can find it in `/tg doctor`. To buy Pro or ask a question, message [@Dmitriy122315](https://t.me/Dmitriy122315) on Telegram or the bot [@bridgemostmc_bot](https://t.me/bridgemostmc_bot). Lite also shows a Pro link when someone tries a Pro feature.
+Pro is tied to one server ID. You can find it in `/tg doctor`. To buy Pro or ask a question, message [@PROSTAKverify](https://t.me/PROSTAKverify) on Telegram or the bot [@bridgemostmc_bot](https://t.me/bridgemostmc_bot). Lite also shows a Pro link when someone tries a Pro feature.
 
 ## Useful commands
 
@@ -72,7 +72,7 @@ In Telegram:
 - Modrinth: https://modrinth.com/plugin/telegrambridge-paper
 - SpigotMC: https://www.spigotmc.org/resources/telegrambridge-telegram-notifications-chat-audit-log.141782/
 - Hangar: https://hangar.papermc.io/PROSTAK/TelegramBridge
-- Telegram support: [@Dmitriy122315](https://t.me/Dmitriy122315)
+- Telegram support: [@PROSTAKverify](https://t.me/PROSTAKverify)
 
 ## License
 
