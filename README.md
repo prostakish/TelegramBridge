@@ -12,7 +12,20 @@ This repository is used for plugin updates. It does not contain the source code.
 - [Releases](https://github.com/prostakish/telegrambridge-updates/releases) contains the jar files.
 - [LICENSE.md](LICENSE.md) is the license for Lite and Pro.
 
-The current version is 1.1.1. The plugin checks `latest.json` every 6 hours, downloads the jar for your server version and installs it after the next server restart. It never restarts the server by itself.
+The current version is 1.2.0. The plugin checks `latest.json` every 6 hours, downloads the jar for your server version and installs it after the next server restart. It never restarts the server by itself.
+
+## What's new in 1.2.0
+
+- Pro grief detector: alerts on series of rare ore mining or valuable items, with buttons to roll back CoreProtect for 5 minutes, freeze the player, open their inventory, kick or ban.
+- Pro player dossier `/player`: first and last join, playtime, events, deaths and kills, builds and mining, suspicious actions, warnings, mutes and reports.
+- Pro analytics `/analytics [days]`: a PNG activity chart, unique players, peak online, suspicious events and lag.
+- PNG cards for join, quit and death with skin avatar, nick, online and reason. Pro can change the color, background and logo.
+- Lite `/tg report PLAYER REASON` and `/tg admin REASON`.
+- Public `/server` and `/info` commands.
+- Pro automation schedules: at/every, online and TPS conditions, chat notifications and console commands.
+- Pro web panel and Telegram Mini App: `/panel`, `/api/panel` and Telegram initData auth.
+- Pro server network: hub and node, shared online `/online`, player search `/play` and cross-server chat.
+- More resilient Telegram connection: reconnect delay up to 30 seconds, throttled duplicate errors, recovery notices and longer retries for queued messages.
 
 ## Download
 
@@ -20,9 +33,9 @@ Pick the jar that matches your Paper version.
 
 | Paper | Java | File |
 | --- | --- | --- |
-| 1.20.1 to 1.20.6 | 17+ | `TelegramBridge-1.1.1-mc1.20.jar` |
-| 1.21.x | 21+ | `TelegramBridge-1.1.1-mc1.21.jar` |
-| 26.4+ | 25 | `TelegramBridge-1.1.1-mc26.jar` |
+| 1.20.1 to 1.20.6 | 17+ | `TelegramBridge-1.2.0-mc1.20.jar` |
+| 1.21.x | 21+ | `TelegramBridge-1.2.0-mc1.21.jar` |
+| 26.4+ | 25 | `TelegramBridge-1.2.0-mc26.jar` |
 
 Go to [the latest release](https://github.com/prostakish/telegrambridge-updates/releases/latest) and download the file for your server.
 
@@ -46,6 +59,7 @@ The free Lite version includes:
 - two-way chat between Minecraft and Telegram;
 - basic audit log and web viewer with limits;
 - `/status`, `/players`, `/tps`, `/logs` and `/say` in Telegram;
+- `/tg report PLAYER REASON`, `/tg admin REASON`, `/server` and `/info`;
 - admin commands like `/tg doctor`, `/tg reload`, `/tg status`, `/tg logs`, `/tg gui`, `/tg backup` and `/tg test`.
 
 Pro unlocks all chats and custom formats, PlaceholderAPI, account linking, moderation from Telegram (kick, mute, ban, warnings), the full audit log with search and export, SQLite storage, alerts, subscriptions, automation rules, webhooks, incoming HTTP events, Discord notifications, multi-server support and integrations with Vault, LuckPerms, WorldGuard, CoreProtect and PlaceholderAPI.
